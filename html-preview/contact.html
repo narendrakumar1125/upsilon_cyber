@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Upsilon Cyber Defense</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<div id="page-loader"><span class="logo-icon" style="width:4rem;height:4rem;font-size:1.5rem;border-radius:1rem">◆</span><p>Upsilon Cyber Defense</p><div class="loader-bar"><span></span></div></div>
+<div id="scroll-progress"></div>
+<div id="nav-placeholder"></div>
+<main>
+  <section class="page-hero"><div class="container reveal"><p class="eyebrow">Contact</p><h1>Talk to our security team</h1><p>Book an assessment, request a quote, or ask about managed SOC and MDR.</p></div></section>
+  <section class="section-slate"><div class="container split">
+    <form class="glass reveal contact-form" onsubmit="event.preventDefault();alert('Thank you! (Preview only — wire to your backend when hosting.)');" style="padding:2rem">
+      <label>Name <input type="text" name="name" required placeholder="Your name" /></label>
+      <label>Work email <input type="email" name="email" required placeholder="you@company.com" /></label>
+      <label>Company <input type="text" name="company" placeholder="Company name" /></label>
+      <label>Interest
+        <select name="interest">
+          <option>Managed SOC</option>
+          <option>MDR</option>
+          <option>Cloud Security</option>
+          <option>Incident Response</option>
+          <option>Compliance</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message <textarea name="message" rows="4" placeholder="How can we help?"></textarea></label>
+      <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem">Send Message</button>
+    </form>
+    <div class="reveal">
+      <div class="contact-info-card">
+        <p class="eyebrow">Office</p>
+        <p style="font-size:1.1rem;margin-top:0.5rem;color:#0f172a">📍 Hyderabad - 500089</p>
+      </div>
+      <div class="contact-info-card">
+        <p class="eyebrow">Phone</p>
+        <p style="margin-top:0.5rem"><a href="tel:+917997888844">+91 7997888844</a></p>
+      </div>
+      <div class="contact-info-card">
+        <p class="eyebrow">Email</p>
+        <p style="margin-top:0.5rem"><a href="mailto:support@upsilonsecurity.com">support@upsilonsecurity.com</a></p>
+      </div>
+      <p style="margin-top:1.5rem;color:#64748b;font-size:0.9rem">Response within one business day for enterprise inquiries.</p>
+    </div>
+  </div></section>
+</main>
+<div id="footer-placeholder"></div>
+<script src="assets/layout.js"></script><script>injectLayout('contact.html');</script><script src="assets/app.js"></script>
+</body>
+</html>
